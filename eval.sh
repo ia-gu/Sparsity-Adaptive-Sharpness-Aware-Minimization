@@ -1,0 +1,3 @@
+python eval.py --model=ResNet18 --num_classes=10 --dataset=CIFAR10 --epoch=final_weight --weight_path=$dir
+python fourier_heat_map.py --model=ResNet18 --num_classes=10 --dataset=CIFAR10 --epoch=final_weight --weight_path=$dir
+python view.py --mpi --model=ResNet18 --num_classes=10 --dataset=CIFAR10 --epoch=final_weight --vmin=0 --vmax=5 --x=-1:1:51 --y=-1:1:51 --dir_type=weights --xnorm=filter --xignore=biasbn --ynorm=filter --yignore=biasbn --weight_path=$dir
